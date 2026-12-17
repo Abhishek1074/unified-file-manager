@@ -31,7 +31,7 @@ export function AppShell({ current, children }: { current: (typeof APPS)[number]
             <Button
               key={a.id}
               size="small"
-              href={`http://localhost:${a.port}`}
+              href={import.meta.env.DEV ? `http://localhost:${a.port}` : `../${a.id}/`}
               color={a.id === current ? "primary" : "inherit"}
               variant={a.id === current ? "contained" : "text"}
               disableElevation
