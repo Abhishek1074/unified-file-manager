@@ -1,0 +1,18 @@
+{
+  "name": "brand-hub",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo app: brand assets using the picker",
+  "scripts": {
+    "dev": "vite --port 4202",
+    "build": "vite build",
+    "preview": "vite preview --port 4202",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@ufm/file-core": "*",
+    "@ufm/file-ui": "*",
+    "@ufm/app-shell": "*"
+  }
+}
