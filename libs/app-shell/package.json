@@ -1,0 +1,19 @@
+{
+  "name": "@ufm/app-shell",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared layout and providers for the demo apps",
+  "exports": {
+    ".": "./src/index.tsx"
+  },
+  "main": "./src/index.tsx",
+  "types": "./src/index.tsx",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@ufm/file-core": "*",
+    "@ufm/file-ui": "*"
+  }
+}
