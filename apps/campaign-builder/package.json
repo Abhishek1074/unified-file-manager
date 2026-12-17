@@ -1,0 +1,18 @@
+{
+  "name": "campaign-builder",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo app: campaign form using the picker",
+  "scripts": {
+    "dev": "vite --port 4201",
+    "build": "vite build",
+    "preview": "vite preview --port 4201",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@ufm/file-core": "*",
+    "@ufm/file-ui": "*",
+    "@ufm/app-shell": "*"
+  }
+}
